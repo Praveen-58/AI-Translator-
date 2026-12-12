@@ -1,0 +1,37 @@
+body{
+    background-image: url(Select\ Your\ Language\ UI\ Background.png);
+}
+h1{
+    text-align: center;
+    font-size: 50px;
+    color:darkblue;
+}
+.full{
+}
+.lang1{
+    display: flex;
+    justify-content: space-evenly;
+    padding:10px;
+}
+.card{
+    border: 5px;
+    border-radius: 25px;
+    background-color:aliceblue;
+    width: 300px;
+    height: 120px;
+    text-align: center;
+}
+.lang2{
+    display: flex;
+    justify-content: space-evenly;
+    padding:10px;
+    padding-top: 100px;
+}
+.card h3{
+    font-size: 25px;
+    color:blue;
+}
+.card p{
+    font-size: 20px ;
+    color:dodgerblue;
+}

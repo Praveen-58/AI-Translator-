@@ -1,0 +1,31 @@
+body{
+    background-image: url(Modern\ Blue\ Educational\ Features\ Background.png);
+}
+h2{
+    font-size: 50px;
+    text-align: center;
+    color:darkblue;
+}
+.features{
+    align-content:center;
+    justify-content:center;
+    padding-bottom: 30px;
+}
+.box{
+   background-color:aliceblue;
+   padding: 10px;
+   border:10px;
+   margin: 10px;
+   color:black;
+}
+.box h3{
+    font-size: 20px;
+    color:deepskyblue;
+}
+.box p{
+    font-size: 16px;
+    color:cornflowerblue;
+}
+.full{
+    margin:0 577px ;
+}

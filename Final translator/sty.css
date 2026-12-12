@@ -1,0 +1,64 @@
+.header{
+    background-color:  rgb(71, 121, 222);
+    text-align:center;
+    padding: 10px;
+    color:white;
+}
+body{
+    background-image: url(AI\ MAIN.png);
+}
+.nav{
+    background-color: rgb(71, 121, 222);
+    padding:15px;
+    display:flex;
+   justify-content: space-evenly;
+  
+}
+.nav a{
+    text-decoration:none;
+    font-size:20px;
+    color: azure;
+}
+.main{
+    align-content: center;
+    text-align: center;
+    height: auto;
+    color:dodgerblue;
+}
+.main h1{
+    font-size:30px;
+}
+.main p{
+   font-size: 20px;
+}
+.main b{
+    font-size: 21px;
+}
+.main h3{
+    font-size:21px;
+}
+.hb{
+    text-decoration: none;
+    display: inline-block;
+    background-color:dodgerblue;
+    color: rgb(238, 244, 255);
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.app{
+    display: flex;
+    justify-content: space-evenly;
+    padding-bottom: 30px;
+}
+.ap{
+    border: 5px;
+    border-radius: 25px;
+    background-color:white;
+    color: black;
+    width: 350px;
+    height: 120px;
+    color:cornflowerblue;
+}
+

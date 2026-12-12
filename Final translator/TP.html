@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🎙️AI Voice Translator</title>
+    <link rel="stylesheet" href="voice.css">
+</head>
+<body>
+
+<div class="translator">
+
+    <h1>🎙️ Voice Translator</h1>
+
+    <label>From Language</label>
+    <select id="source">
+        <option>Hindi</option>
+        <option value="ta-IN">Tamil</option>
+        <option value="en-US">English</option>
+    </select>
+    <button onclick="startVoice()">🎤 Speak</button>
+
+    <h3>Recognized Text</h3>
+    <textarea id="input" placeholder="Your speech appears here"></textarea>
+
+    <label>To Language</label>
+    <select id="target">
+        <option value="en">English</option>
+        <option value="ta">Tamil</option>
+        <option value="hi">Hindi</option>
+        <option>Ho</option>
+        <option>Santhali</option>
+        <option>Mundari</option>
+    </select>
+
+    <button>Translate</button>
+
+    <h3>Translated Text</h3>
+    <textarea id="output"></textarea>
+
+    <button>🔊 Listen</button>
+
+</div>
+
+<script src="voice.js"></script>
+
+</body>
+</html>
